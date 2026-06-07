@@ -6,13 +6,12 @@ This modification makes the first ever version of Minecraft (rd-132211) actually
 
 ## Features
 
-- Full 9‑slot inventory with proper atlas texture slots
+- Inventory system
 - 3D hand holding the currently selected block (animated on use)
 - Correct block textures for wood (top/bottom vs sides) and grass/dirt
 - Balanced block hardness – stone cannot be broken instantly with bare hands
 - Crack animation during block breaking
-- Inventory item icons rendered directly from terrain.png
-- Survival mode logic (place, break, collect items, basic crafting with C key)
+- Survival mode logic (place, break, collect items, basic crafting with E key)
 
 ## Requirements
 
